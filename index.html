@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="静岡・浜名湖のうなぎ文化、養殖、食べ方、名店まで。浜名湖うなぎの魅力を紹介するサイトです。">
+  <title>浜名湖うなぎ — 静岡の味わい</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="logo" href="#top" aria-label="トップへ">
+        <span class="logo-mark" aria-hidden="true">鰻</span>
+        <span class="logo-text">浜名湖うなぎ</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="visually-hidden">メニュー</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="メインナビゲーション">
+        <ul>
+          <li><a href="#about">浜名湖とは</a></li>
+          <li><a href="#culture">うなぎ文化</a></li>
+          <li><a href="#farming">養殖のしくみ</a></li>
+          <li><a href="#cuisine">味わい方</a></li>
+          <li><a href="#visit">訪ねる</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">静岡県 · 浜名湖</p>
+        <h1 id="hero-title">湖が育てる、<br>とろける一本のうなぎ</h1>
+        <p class="hero-lead">
+          汽水の浜名湖で育ったうなぎは、身がふっくら、脂がのって甘みが際立つ。
+          蒲焼の香ばしさと、何百年も続く食文化が、ここにあります。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#culture">文化を知る</a>
+          <a class="btn btn-ghost" href="#cuisine">食べ方を見る</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <svg class="eel-illustration" viewBox="0 0 320 120" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="eelGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#3d2314"/>
+              <stop offset="45%" stop-color="#6b3a1f"/>
+              <stop offset="100%" stop-color="#2a1810"/>
+            </linearGradient>
+          </defs>
+          <path fill="url(#eelGrad)" d="M20 65 C40 35, 80 25, 120 40 C160 55, 200 30, 260 45 C290 55, 305 60, 310 62 C300 70, 270 75, 240 72 C200 68, 150 85, 100 78 C60 72, 35 75, 15 68 Z"/>
+          <ellipse cx="285" cy="58" rx="4" ry="3" fill="#1a1008"/>
+        </svg>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="浜名湖うなぎの特徴">
+      <ul class="stats-grid">
+        <li>
+          <span class="stat-value">汽水湖</span>
+          <span class="stat-label">海水と淡水が交わる環境</span>
+        </li>
+        <li>
+          <span class="stat-value">蒲焼</span>
+          <span class="stat-label">タレを何度も重ねる伝統</span>
+        </li>
+        <li>
+          <span class="stat-value">土用の丑</span>
+          <span class="stat-label">夏のうなぎの日の風習</span>
+        </li>
+        <li>
+          <span class="stat-value">浜松</span>
+          <span class="stat-label">名産地として知られる街</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="section-inner">
+        <header class="section-header">
+          <span class="section-tag">About</span>
+          <h2 id="about-title">浜名湖という場所</h2>
+        </header>
+        <div class="split">
+          <div class="split-text">
+            <p>
+              浜名湖は静岡県西部に広がる汽水湖で、太平洋とつながっています。
+              潮の満ち引きによって塩分濃度が変化するこの環境は、うなぎの養殖に適した条件を作り出します。
+            </p>
+            <p>
+              湖の周囲には浜松市をはじめとする温泉地や果樹園が広がり、
+              観光と食が一体となった地域文化が育ってきました。
+              うなぎはその象徴であり、地元の誇りでもあります。
+            </p>
+          </div>
+          <figure class="split-card map-card">
+            <div class="map-visual" aria-hidden="true">
+              <span class="map-lake">浜名湖</span>
+              <span class="map-city">浜松</span>
+              <span class="map-sea">太平洋</span>
+            </div>
+            <figcaption>汽水湖と周辺の関係（模式図）</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="culture" aria-labelledby="culture-title">
+      <div class="section-inner">
+        <header class="section-header">
+          <span class="section-tag">Culture</span>
+          <h2 id="culture-title">うなぎ文化のあゆみ</h2>
+        </header>
+        <ol class="timeline">
+          <li class="timeline-item">
+            <time datetime="江戸時代">江戸時代</time>
+            <h3>湖岸での養殖が広まる</h3>
+            <p>浜名湖周辺でうなぎの養殖が本格化。蒲焼の技法も発展し、旅人や商人に運ばれていきました。</p>
+          </li>
+          <li class="timeline-item">
+            <time datetime="明治以降">明治〜昭和</time>
+            <h3>名産地としての地位</h3>
+            <p>鉄道網の発達とともに「浜松のうなぎ」は全国に知られるようになり、専門店文化が花開きました。</p>
+          </li>
+          <li class="timeline-item">
+            <time datetime="現代">現代</time>
+            <h3>伝統と技術の融合</h3>
+            <p>養殖技術の進化とともに、品質管理や持続可能な漁業への取り組みも進んでいます。</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="farming" aria-labelledby="farming-title">
+      <div class="section-inner">
+        <header class="section-header">
+          <span class="section-tag">Farming</span>
+          <h2 id="farming-title">養殖のしくみ</h2>
+          <p class="section-intro">浜名湖のうなぎが美味しい理由は、水質と丁寧な育成にあります。</p>
+        </header>
+        <div class="cards">
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">01</span>
+            <h3>稚魚から丁寧に</h3>
+            <p>稚魚を導入し、湖や養殖池で十分な期間かけて育てます。急がず、ストレスを減らす管理が身の質につながります。</p>
+          </article>
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">02</span>
+            <h3>汽水の恵み</h3>
+            <p>天然に近い塩分バランスの水は、うなぎの旨味成分を引き出すと言われています。環境の変化にも敏感に対応します。</p>
+          </article>
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">03</span>
+            <h3>出荷前の仕上げ</h3>
+            <p>出荷のタイミングを見極め、脂のりと身の張りが最もよい状態で市場や料理店へ届けられます。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="cuisine" aria-labelledby="cuisine-title">
+      <div class="section-inner">
+        <header class="section-header">
+          <span class="section-tag">Cuisine</span>
+          <h2 id="cuisine-title">味わい方</h2>
+        </header>
+        <div class="cuisine-grid">
+          <article class="cuisine-item">
+            <h3>蒲焼（かばやき）</h3>
+            <p>開いた身を炭火で焼き、甘辛いタレを何度も塗り重ねる王道の一品。ご飯と一緒にいただくのが定番です。</p>
+          </article>
+          <article class="cuisine-item">
+            <h3>白焼き（しらやき）</h3>
+            <p>タレを使わず塩だけで味わう焼き方。うなぎ本来の脂と旨味を、まっすぐに感じられます。</p>
+          </article>
+          <article class="cuisine-item">
+            <h3>ひつまぶし風</h3>
+            <p>三杯目はお茶やだしを注いでお茶漬けに。最後まで飽きない、食べ尽くす楽しみ方です。</p>
+          </article>
+          <article class="cuisine-item">
+            <h3>土用の丑の日</h3>
+            <p>夏の暑さに負けないよう、栄養豊富なうなぎを食べる習慣。浜名湖産は贈答にも喜ばれます。</p>
+          </article>
+        </div>
+        <aside class="tip-box">
+          <h3>美味しく食べるコツ</h3>
+          <ul>
+            <li>届いてすぐではなく、少し蒸し直すとふっくら戻りやすい</li>
+            <li>タレは最後にかけ、ご飯と一緒に味わう</li>
+            <li>地元では「開き」より「丸焼き」にこだわる店も</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="visit" aria-labelledby="visit-title">
+      <div class="section-inner">
+        <header class="section-header">
+          <span class="section-tag">Visit</span>
+          <h2 id="visit-title">浜名湖を訪ねる</h2>
+        </header>
+        <div class="visit-grid">
+          <div class="visit-block">
+            <h3>アクセス</h3>
+            <p>東海道新幹線「浜松駅」から浜名湖方面へ。レンタカーや路線バスで湖岸の飲食店街へ向かうのが便利です。</p>
+          </div>
+          <div class="visit-block">
+            <h3>楽しみ方</h3>
+            <p>うなぎ料理のほか、浜名湖パルパス、かんざんじ温泉、うなぎパイなどの土産も人気。季節の花や夕景も見どころです。</p>
+          </div>
+          <div class="visit-block">
+            <h3>お土産</h3>
+            <p>冷凍・真空パックの蒲焼、タレ付きセット、関連スイーツなど。遠方への贈答用も充実しています。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="section-inner">
+        <h2 id="cta-title">湖の恵みを、食卓へ</h2>
+        <p>浜名湖うなぎは、土地の歴史と職人の技が重なった味です。次の旅や特別な日の食卓に、ぜひ取り入れてみてください。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="footer-brand">浜名湖うなぎ紹介サイト</p>
+    <p class="footer-note">※ 店舗情報・価格は各事業者へご確認ください。本サイトは文化紹介を目的としています。</p>
+    <p class="footer-copy"><small>&copy; 2026 Hamanako Unagi</small></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
