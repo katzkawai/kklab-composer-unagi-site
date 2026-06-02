@@ -40,10 +40,23 @@ python3 -m http.server 8765
 
 `index.html` をファイルとして直接開くこともできますが、一部のブラウザでは相対パスの挙動が異なる場合があります。
 
+## 公開サイト（GitHub Pages）
+
+`main` ブランチのルートから GitHub Pages で配信しています。
+
+| 用途 | URL |
+|------|-----|
+| 公開サイト（カスタムドメイン） | https://katzkawai.org/kklab-composer-unagi-site/ |
+| GitHub Pages（リダイレクト） | https://katzkawai.github.io/kklab-composer-unagi-site/ |
+| リポジトリ | https://github.com/katzkawai/kklab-composer-unagi-site |
+
+`main` へプッシュすると、数分以内にサイトが更新されます。
+
 ## 更新履歴
 
 ### 2026-06-02
 
+- **GitHub Pages を有効化** — `main` ブランチ `/` から公開（上記URLで配信）
 - **README.md を追加** — リポジトリ概要・構成・起動方法・更新履歴を記載
 - **初回リリース**（コミット `d97aba0`）— 浜名湖うなぎ紹介サイト一式を追加
   - `index.html` — 日本語コンテンツ、セマンティックHTML、アクセシビリティ対応
